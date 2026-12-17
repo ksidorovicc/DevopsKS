@@ -30,18 +30,4 @@ $ sudo ls -l /srv/project
 
 
 
-## Task 2 – ping and traceroute
-
-TODO
-
-## Task 3 – netstat and ifconfig
-
-TODO
-
-## Task 4 – SSH server with key-based authentication
-
-TODO
-
-## Task 5 – Firewall (iptables)
-
-TODO
+## Task 2 
