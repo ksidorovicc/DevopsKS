@@ -31,3 +31,6 @@ $ sudo ls -l /srv/project
 
 
 ## Task 2 
+
+The standard `traceroute` (UDP) showed only `* * *` and `traceroute -I` (ICMP) failed with
+`connect: Operation not supported`.
