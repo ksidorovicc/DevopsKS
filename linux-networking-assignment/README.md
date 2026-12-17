@@ -1,9 +1,9 @@
-# Linux & Networking Assignment
-
-Environment: Ubuntu on WSL (Windows Subsystem for Linux)
 
 
-## Task 1 – Users, groups and permissions
+E
+
+
+## Task 1
 
 ### Commands used
 
@@ -28,11 +28,7 @@ $ sudo ls -l /srv/project
 -rw-rw---- 1 jonas dev 16 Dec 17 20:39 notes.txt
 ```
 
-### Explanation
 
-- `770` on the directory: the owner and the group can read, write and enter it; others have no access.
-- `660` on the file: the owner and the group can read and write it; others have no access.
-- Permission digits: r = 4, w = 2, x = 1. The order is owner, group, others.
 
 ## Task 2 – ping and traceroute
 
